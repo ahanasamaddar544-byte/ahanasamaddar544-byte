@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there 👋, I'm Ahana Samaddar!
 
-<!--
-**ahanasamaddar544-byte/ahanasamaddar544-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Information Technology Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 About Me
+- Currently pursuing B.Tech in IT.
+- Interested in Software Development.
+- Learning Python, Java and C.
+- Building my programming skills through projects.
+
+### 🛠️ Skills
+- Python
+- Java
+- C Programming
+- Git & GitHub
+
+### 📚 Currently Learning
+- Python Programming
+- Java OOP
+- Data Structures & Algorithms
+
+### 🎯 Goals
+- Build real-world projects.
+- Improve problem-solving skills.
+- Get a Software Developer Internship.
+
+### 📫 Connect With Me
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/ahana-samaddar-8a1393413/)
+-
